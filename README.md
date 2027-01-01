@@ -87,6 +87,7 @@ Click a link to jump to the appropriate section. Both sections are organized alp
 * Product Hunt - https://www.producthunt.com/
 * Project Hatch - https://www.projecthatch.co/your-story/
 * SaaSHub - https://www.saashub.com/
+* AffiliList - https://www.affililist.com/submit
 * SaasRow - https://saasrow.com/
 * Saijo's Tools List - https://saijogeorge.com/best-marketing-tools/
 * Show HN - https://news.ycombinator.com/showhn.html
